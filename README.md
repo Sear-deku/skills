@@ -10,7 +10,7 @@
 
 | Skill | 说明 | 入口 |
 | :--- | :--- | :--- |
-| `agent-prose-audit` | 审计仓库中面向智能体的非结构化文本（`AGENTS.md`、skills、Cursor 规则、架构/规格文档），先将可强制执行规则转化为代码/类型/lint/测试，再通过 3×3 盲法消融实验实证清理低价值上下文文本。 | [SKILL.md](./skills/agent-prose-audit/SKILL.md) |
+| `agent-prose-audit` | 审计仓库中面向智能体的非结构化文本（`AGENTS.md`、skills、Cursor 规则、架构/规格文档），先将可强制执行规则转化为代码/类型/lint/测试，再通过 3×3 盲法消融实验实证清理低价值上下文文本。 | [SKILL.md](./skills/agent-prose-audit/SKILL.md) · [中文说明](./skills/agent-prose-audit/README.md) |
 
 ### 前端与界面设计（UI & Frontend Design）
 
