@@ -12,7 +12,13 @@
 | :--- | :--- | :--- |
 | `agent-prose-audit` | 审计仓库中面向智能体的非结构化文本（`AGENTS.md`、skills、Cursor 规则、架构/规格文档），先将可强制执行规则转化为代码/类型/lint/测试，再通过 3×3 盲法消融实验实证清理低价值上下文文本。 | [SKILL.md](./skills/agent-prose-audit/SKILL.md) |
 
-> 后续新增技能将按主题持续归类（如：上下文与规则治理、开发与重构、测试与验证、调试与排障、研究与架构分析、工作流编排等）。
+### 前端与界面设计（UI & Frontend Design）
+
+| Skill | 说明 | 入口 |
+| :--- | :--- | :--- |
+| `ui-type-color` | 提炼自 Default Studio 创始人 Isaac Karimov 的 40 个设计知识点（字体排版 25 条 + 色彩体系与交互工程化 15 条）与 16 组 AI 设计提示词，附 WCAG 对比度、色阶生成与 CSS 规范自动扫描脚本。 | [SKILL.md](./skills/ui-type-color/SKILL.md) · [中文说明](./skills/ui-type-color/README.md) |
+
+> 后续新增技能将按主题持续归类（如：上下文与规则治理、前端与界面设计、开发与重构、测试与验证、调试与排障、研究与架构分析、工作流编排等）。
 
 ---
 
