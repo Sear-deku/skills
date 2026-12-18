@@ -6,11 +6,12 @@
 
 ## 技能分类索引
 
-### 上下文与规则治理（Context & Governance）
+### 提示词与上下文治理（Prompting & Context Governance）
 
 | Skill | 说明 | 入口 |
 | :--- | :--- | :--- |
 | `agent-prose-audit` | 审计仓库中面向智能体的非结构化文本（`AGENTS.md`、skills、Cursor 规则、架构/规格文档），先将可强制执行规则转化为代码/类型/lint/测试，再通过 3×3 盲法消融实验实证清理低价值上下文文本。 | [SKILL.md](./skills/agent-prose-audit/SKILL.md) · [中文说明](./skills/agent-prose-audit/README.md) |
+| `gpt-6-3-prompting` | 通读整理自 OpenAI GPT-6.3 Astra 官方指南的提示词优化技能，涵盖单变量减法审计、官方 5 大 Codex 行为调优模板、Skills/`AGENTS.md` 重构、24h 持久推理与原生音视频提示词策略，附反模式与 API 迁移自动检测脚本。 | [SKILL.md](./skills/gpt-6-3-prompting/SKILL.md) · [中文说明](./skills/gpt-6-3-prompting/README.md) |
 
 ### 前端与界面设计（UI & Frontend Design）
 
