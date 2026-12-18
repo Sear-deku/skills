@@ -24,6 +24,7 @@
 | Skill | 说明 | 入口 |
 | :--- | :--- | :--- |
 | `socratic-tutor` | 收录自 Jane Street 开源（MIT）的苏格拉底式私人导师技能：先摸底测验、构建 0–5 级 ASCII 技能图谱、一次一问追问推理、穿插间隔复习与综合考核，已补充中文触发词与快捷命令支持。 | [SKILL.md](./skills/socratic-tutor/SKILL.md) · [中文说明](./skills/socratic-tutor/README.md) |
+| `zpd-daily-reading` | 灵感源自万维钢访谈与数字生命卡兹克分享的维果茨基「最近发展区（ZPD）」每日认知拓展技能：主动跨学科串联研究故事、搭建认知脚手架、以反问促内化，并支持 L1–L5 动态调难与跨会话续读状态块。 | [SKILL.md](./skills/zpd-daily-reading/SKILL.md) · [中文说明](./skills/zpd-daily-reading/README.md) |
 
 > 后续新增技能将按主题持续归类（如：提示词与上下文治理、前端与界面设计、学习与辅导、开发与重构、测试与验证、调试与排障、研究与架构分析、工作流编排等）。
 
