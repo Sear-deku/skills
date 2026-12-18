@@ -19,7 +19,13 @@
 | :--- | :--- | :--- |
 | `ui-type-color` | 提炼自 Default Studio 创始人 Isaac Karimov 的 40 个设计知识点（字体排版 25 条 + 色彩体系与交互工程化 15 条）与 16 组 AI 设计提示词，附 WCAG 对比度、色阶生成与 CSS 规范自动扫描脚本。 | [SKILL.md](./skills/ui-type-color/SKILL.md) · [中文说明](./skills/ui-type-color/README.md) |
 
-> 后续新增技能将按主题持续归类（如：上下文与规则治理、前端与界面设计、开发与重构、测试与验证、调试与排障、研究与架构分析、工作流编排等）。
+### 学习与辅导（Learning & Tutoring）
+
+| Skill | 说明 | 入口 |
+| :--- | :--- | :--- |
+| `socratic-tutor` | 收录自 Jane Street 开源（MIT）的苏格拉底式私人导师技能：先摸底测验、构建 0–5 级 ASCII 技能图谱、一次一问追问推理、穿插间隔复习与综合考核，已补充中文触发词与快捷命令支持。 | [SKILL.md](./skills/socratic-tutor/SKILL.md) · [中文说明](./skills/socratic-tutor/README.md) |
+
+> 后续新增技能将按主题持续归类（如：提示词与上下文治理、前端与界面设计、学习与辅导、开发与重构、测试与验证、调试与排障、研究与架构分析、工作流编排等）。
 
 ---
 
